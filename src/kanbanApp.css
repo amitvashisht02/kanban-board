@@ -1,0 +1,59 @@
+:root {
+    --bg:#f7fbff; --card: #fff; --muted:#666; --accent: #0b74de;
+}
+
+* {box-sizing: border-box;}
+
+body {
+    margin: 0; 
+    font-family: system-ui, Segoe UI, Roboto, Arial; 
+    background: var(--bg); 
+    color: #111;
+}
+
+.simple-app {padding: 16px;}
+
+.title {
+    margin: 0 0 12px 0; 
+    font-size: 18px;
+}
+
+.board {
+    display: flex; 
+    gap: 12px;
+}
+
+.col {
+    width: 220px; 
+    background: #fff; 
+    padding: 10px; 
+    border-radius: 8px; 
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    min-height: 120px;
+}
+
+.col-title {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.cards {min-height: 60px;}
+
+.card {
+    padding: 8px;
+    border-radius: 6px;
+    background: var(--card);
+    margin-bottom: 8px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+    cursor: grab;
+}
+
+.card:active {cursor: grabbing;}
+
+.note {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 13px
+}
+
+@media(max-width:640px){ .board{flex-direction:column} .col{width:auto} }
